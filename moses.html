@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita Bola Terpanas: 5 Isu Utama yang Guncang Dunia Sepak Bola!</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Styling judul berita */
+    .news-item-content h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: #1f2937;
+    }
+
+    /* Input kalkulator */
+    .calc-input {
+      @apply w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-indigo-400 focus:outline-none;
+    }
+
+    /* Tombol kalkulator */
+    .calc-btn {
+      width: 100%;
+      font-weight: bold;
+      color: white;
+      padding: 0.75rem 1rem;
+      border-radius: 0.75rem;
+      background: linear-gradient(90deg, #4f46e5, #9333ea);
+      box-shadow: 0 4px 10px rgba(79, 70, 229, 0.3);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .calc-btn:hover {
+      background: linear-gradient(90deg, #6366f1, #a855f7);
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+    }
+
+    .calc-btn:active {
+      transform: translateY(0) scale(0.98);
+      box-shadow: 0 4px 10px rgba(79, 70, 229, 0.3);
+    }
+  </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+  <div class="bg-white rounded-xl shadow-2xl overflow-hidden max-w-3xl w-full">
+    <!-- HEADER GAMBAR -->
+    <header>
+      <img src="assets/barca.jpg" 
+           alt="Stadion sepak bola megah dengan lampu sorot" 
+           class="w-full h-64 object-cover">
+    </header>
+
+    <!-- KONTEN -->
+    <main class="p-6 md:p-8">
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-900 leading-tight mb-3">
+        Rangkuman 5 Berita Bola Terpanas Pekan Ini!
+      </h1>
+      <p class="text-sm text-gray-500 mb-6">
+        Diterbitkan oleh: Moses Sport News | Senin, 22 September 2025
+      </p>
+
+      <article class="prose max-w-none text-gray-700 leading-relaxed">
+        <p>
+          Dunia sepak bola tidak pernah berhenti berputar. Dari drama bursa transfer hingga kejutan di liga-liga top Eropa, pekan ini dipenuhi dengan berita-berita menarik yang menjadi perbincangan hangat di kalangan penggemar. Berikut adalah 5 rangkuman berita terpanas yang kami himpun.
+        </p>
+        
+        <!-- Berita 1 -->
+        <div class="news-item mt-8 flex flex-col sm:flex-row items-start gap-4">
+          <img src="assets/mbappe.jpg" class="w-full sm:w-40 rounded-lg shadow-md object-cover">
+          <div class="news-item-content flex-1">
+            <h3>1. Saga Transfer Mbappé Akhirnya Berakhir</h3>
+            <p>Setelah bertahun-tahun spekulasi, Kylian Mbappé akhirnya resmi diperkenalkan sebagai pemain baru Real Madrid. Transfer ini menutup salah satu saga transfer paling panjang dalam sejarah sepak bola modern.</p>
+            <a href="https://sports.yahoo.com/article/mbappe-mother-opens-real-madrid-133300886.html?fr=sycsrp_catchall" class="text-indigo-600 hover:text-indigo-800 font-semibold inline-block mt-2">Baca Selengkapnya &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Berita 2 -->
+        <div class="news-item mt-8 flex flex-col sm:flex-row items-start gap-4">
+          <img src="assets/ipswich.jpg" alt="Gambar berita tentang Ipswich Town" class="w-full sm:w-40 rounded-lg shadow-md object-cover">
+          <div class="news-item-content flex-1">
+            <h3>2. Kejutan di Puncak Klasemen Liga Premier Inggris</h3>
+            <p>Tim promosi Ipswich Town secara mengejutkan memuncaki klasemen sementara Liga Premier Inggris setelah enam pekan, menjadi kuda hitam yang paling diperhitungkan musim ini.</p>
+            <a href="https://www.itfc.co.uk/" class="text-indigo-600 hover:text-indigo-800 font-semibold inline-block mt-2">Baca Selengkapnya &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Berita 3 -->
+        <div class="news-item mt-8 flex flex-col sm:flex-row items-start gap-4">
+          <img src="assets/bayern.jpg" alt="Gambar berita Liga Champions" class="w-full sm:w-40 rounded-lg shadow-md object-cover">
+          <div class="news-item-content flex-1">
+            <h3>3. Drama Menit Akhir di Liga Champions</h3>
+            <p>Laga panas antara Bayern Munich dan Barcelona berakhir dramatis dengan gol kemenangan Jamal Musiala di menit ke-94, membuat posisi Barcelona di grup neraka semakin sulit.</p>
+            <a href="https://www.uefa.com/uefachampionsleague/" class="text-indigo-600 hover:text-indigo-800 font-semibold inline-block mt-2">Baca Selengkapnya &rarr;</a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- PEMISAH -->
+    <hr class="border-gray-200">
+
+    <!-- KALKULATOR -->
+    <section class="p-6 md:p-8 bg-gray-50 rounded-b-xl">
+      <h2 class="text-xl font-semibold text-gray-800 mb-4">Kalkulator Penjumlahan Sederhana</h2>
+      <p class="text-gray-600 mb-5">Masukkan lima angka di bawah ini untuk melihat hasil penjumlahannya.</p>
+      
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-4 mb-5">
+        <input type="number" id="num1" placeholder="Angka 1" class="calc-input">
+        <input type="number" id="num2" placeholder="Angka 2" class="calc-input">
+        <input type="number" id="num3" placeholder="Angka 3" class="calc-input">
+        <input type="number" id="num4" placeholder="Angka 4" class="calc-input">
+        <input type="number" id="num5" placeholder="Angka 5" class="calc-input">
+      </div>
+
+      <button id="calculateBtn" class="calc-btn">
+        ➕ Jumlahkan Angka
+      </button>
+
+      <div id="result" class="mt-5 text-center text-2xl font-bold text-gray-900 h-8"></div>
+    </section>
+  </div>
+
+  <!-- Script Kalkulator -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const calculateBtn = document.getElementById('calculateBtn');
+      const resultDiv = document.getElementById('result');
+
+      calculateBtn.addEventListener('click', () => {
+        let totalSum = 0;
+
+        for (let i = 1; i <= 5; i++) {
+          const inputElement = document.getElementById(`num${i}`);
+          const value = parseFloat(inputElement.value) || 0;
+          totalSum += value;
+        }
+
+        resultDiv.textContent = `Hasil Penjumlahan: ${totalSum}`;
+      });
+    });
+  </script>
+</body>
+</html>
